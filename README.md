@@ -1,4 +1,4 @@
-PPD_File_Editor
+PPD_File_Editor Windows版
 
 プリンターのPPDファイルを安全に編集できるようGUIで一見できるようにしました。
 用紙設定画面で絶対に使わない用紙サイズがズラ～っと出てうざい。
@@ -11,7 +11,7 @@ PPD_File_Editor
 OS : Windows11 pro 　
 Printer : FUJIFILM ApeosPro C650
 
-MAC版はPythonコードから勝手に作ってください。
+MAC版はPythonコードでは知らせるか、ソースから勝手に作ってください。
 
 
 
