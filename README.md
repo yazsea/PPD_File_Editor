@@ -11,7 +11,7 @@ PPD_File_Editor Windows版
 OS : Windows11 pro 　
 Printer : FUJIFILM ApeosPro C650
 
-MAC版はPythonコードでは知らせるか、ソースから勝手に作ってください。
+MAC版はPythonコードで走らせるか、ソースから勝手に作ってください。
 
 
 
