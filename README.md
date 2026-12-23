@@ -1,10 +1,10 @@
-PPD_File_Editor Windows版
+<p>PPD_File_Editor Windows版</p>
 
-PPD（PostScript Printer Description）ファイルの用紙サイズを安全に編集できるようにGUI化しました。
+PPD（PostScript Printer Description）ファイルの用紙サイズを安全に編集できるようにGUI化しました。<br
 
 用紙設定画面で絶対に使わない用紙サイズがズラ～っと出てうざい。
 そんなときに項目を削除してスッキリさせてください。
-ついでにユーザーオリジナルサイズの作成、編集もできるようにしました。
+ついでにユーザーオリジナルサイズの作成、編集もできるようにしました。<br
 
 ※サイズの順番は、PPDを読み込んだドライバに依存しますので変更しても意味がありません。
 
